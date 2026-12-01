@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="650" viewBox="0 0 1200 650">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#171018"/><stop offset="1" stop-color="#30202D"/></linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#A2090F"/><stop offset="1" stop-color="#F05A62"/></linearGradient>
+  </defs>
+  <rect width="1200" height="650" rx="32" fill="url(#bg)"/>
+  <circle cx="1030" cy="100" r="190" fill="#A2090F" opacity=".18"/>
+  <text x="80" y="105" fill="#F5A2A7" font-family="Arial,sans-serif" font-size="24" font-weight="700" letter-spacing="6">FULL-STACK WEB APPLICATION</text>
+  <text x="80" y="190" fill="#fff" font-family="Arial,sans-serif" font-size="68" font-weight="700">FanHub Plus</text>
+  <text x="80" y="238" fill="#D8CDD7" font-family="Arial,sans-serif" font-size="25">A community platform for fans</text>
+  <rect x="80" y="315" width="300" height="190" rx="22" fill="#FFFFFF" fill-opacity=".08" stroke="#FFFFFF" stroke-opacity=".25"/>
+  <rect x="450" y="315" width="300" height="190" rx="22" fill="#FFFFFF" fill-opacity=".08" stroke="#FFFFFF" stroke-opacity=".25"/>
+  <rect x="820" y="315" width="300" height="190" rx="22" fill="#FFFFFF" fill-opacity=".08" stroke="#FFFFFF" stroke-opacity=".25"/>
+  <g fill="#fff" font-family="Arial,sans-serif" text-anchor="middle">
+    <text x="230" y="390" font-size="34" font-weight="700">React</text><text x="230" y="438" font-size="22" fill="#D8CDD7">Frontend</text>
+    <text x="600" y="390" font-size="34" font-weight="700">Express</text><text x="600" y="438" font-size="22" fill="#D8CDD7">API layer</text>
+    <text x="970" y="390" font-size="34" font-weight="700">Vercel</text><text x="970" y="438" font-size="22" fill="#D8CDD7">Deployment</text>
+  </g>
+  <path d="M380 410H450 M750 410H820" stroke="url(#accent)" stroke-width="8" stroke-linecap="round"/>
+  <rect x="80" y="555" width="250" height="52" rx="26" fill="url(#accent)"/>
+  <text x="205" y="590" fill="#fff" font-family="Arial,sans-serif" font-size="21" font-weight="700" text-anchor="middle">LIVE ON VERCEL</text>
+</svg>
