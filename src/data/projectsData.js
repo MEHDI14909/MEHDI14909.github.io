@@ -314,7 +314,7 @@ export const COMPLETED_PROJECTS = [
     purpose: 'Fan Community & Content Platform',
     description:
       'A fan-focused platform for exploring fandom content, discovering events and merchandise, managing bookmarks, and engaging with community features.',
-    previewImage: '/assets/projects/fanhub-plus-preview.svg',
+    previewImage: '/assets/projects/fanhub-plus-preview-v2.svg',
     secondaryImage: null,
     previewMode: 'screenshot',
     previewObjectPosition: 'object-center',
