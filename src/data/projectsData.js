@@ -303,6 +303,34 @@ export const COMPLETED_PROJECTS = [
       'MongoDB database connection helper powered by Mongoose ODM',
     ],
   },
+  {
+    id: 'fanhub-plus',
+    index: '11',
+    name: 'FanHub Plus',
+    category: 'fullstack',
+    isPriority: true,
+    priorityRank: 6,
+    isFullStack: false,
+    purpose: 'Fan Community & Content Platform',
+    description:
+      'A fan-focused platform for exploring fandom content, discovering events and merchandise, managing bookmarks, and engaging with community features.',
+    previewImage: '/assets/projects/fanhub-plus-preview.svg',
+    secondaryImage: null,
+    previewMode: 'screenshot',
+    previewObjectPosition: 'object-center',
+    previewAccent: 'from-[#171018] via-[#30202D] to-[#110C15]',
+    githubUrl: 'https://github.com/MEHDI14909/fanhub-plus',
+    liveUrl: 'https://fanhub-plus-gules.vercel.app/',
+    frontendStack: ['React', 'Vite', 'TypeScript', 'JavaScript'],
+    backendStack: ['Node.js', 'Express.js', 'Vercel Serverless API'],
+    databaseStack: [],
+    developmentNote: 'React frontend connected to an Express API deployed on Vercel',
+    features: [
+      'Browse fandom categories and content collections',
+      'Explore events, characters, and merchandise',
+      'User accounts, profiles, and bookmark features',
+    ],
+  },
 ];
 
 export const FULLSTACK_PROJECTS = COMPLETED_PROJECTS.filter((p) => p.isFullStack);
